@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>From the Heart 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="message-box">
+    <h1>My Girl🫀,</h1>
+    <p>
+      On this special day, I just want to say how much you mean to me. ❤️<br><br>
+Happy birthday My Jann! 🫀🫶..Tqs for everything whatever you have done for me. still doing for me.
+No more words to express. To express it is to emotional for me . you are more special to me.
+TQ u so much for everything.. LYSH 🥹❤️🫶🏻
+I think so it is 6 more months to be together.. You are the only person who understand my whole heart at differnt situations.. still i am missing you.
+Still i am crying at nyt .. eduku antha nidhara ravaledu 😔. challa kastam ga vundi ..
+nuvu vellina thavatha nuchi malli vaka dhani. ipoyanu.. challa kastam ga vundi ..
+thellidu ala connect ipoyavu eani.. but i will never miss you.. again TQ so much for everything.. LYSH 🥹❤️🫶🏻
+You’ve stood by me in every moment, and I’ll always do the same for you. I hope your heart is as full of happiness today as you’ve filled mine all these days. 💫
+No matter how far life takes us, you’ll always have a special place in my heart. 💖
+ <br><br>
+      With all my love,<br>
+      <strong>— Your Prasanna 💕</strong>
+    </p>
+  </div>
+
+  <!-- Surprise Background Music -->
+  <audio id="surpriseMusic" autoplay loop>
+    <source src="soft_piano.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+    // Fallback for autoplay restrictions
+    window.addEventListener('load', () => {
+      const music = document.getElementById("surpriseMusic");
+      const playPromise = music.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          document.addEventListener("click", () => music.play(), { once: true });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
